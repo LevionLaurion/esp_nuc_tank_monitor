@@ -24,7 +24,9 @@ The NUC fetches the prices every 5 minutes, keeps them in SQLite and pushes the 
 
 ## Hardware
 
-Seeed XIAO ESP32S3 Plus · 1.8" TFT ST7735S 128x160 · HLK-LD2450 radar · 4 buttons on a resistor ladder · any always-on Linux box (NUC, Raspberry Pi)
+Seeed XIAO ESP32S3 Plus · 1.8" TFT ST7735S 128x160 · HLK-LD2450 radar · 4 buttons on a resistor ladder · 3D-printed case · any always-on Linux box (NUC, Raspberry Pi)
+
+**[Case and print files](print)**
 
 | Part | Pin |
 |---|---|
@@ -58,4 +60,4 @@ After 30 seconds the display returns to the price.
 
 ## License
 
-Code: [GPL-3.0](LICENSE). Photos: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+Code: [GPL-3.0](LICENSE). Case and photos: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
