@@ -1,0 +1,10 @@
+[Unit]
+Description=Tank monitor: forecast every hour
+
+[Timer]
+# One minute past the hour: the collect run of :00 is done by then.
+OnCalendar=*:01
+AccuracySec=10s
+
+[Install]
+WantedBy=timers.target

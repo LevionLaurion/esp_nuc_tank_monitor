@@ -1,0 +1,14 @@
+[Unit]
+Description=Tank monitor: web page and CSV on 127.0.0.1:8773
+After=network-online.target
+
+[Service]
+WorkingDirectory=%h/esp_nuc_tank_monitor
+# For the status dot in the page header (TANK_MONITOR_STATUS_FILE, optional)
+EnvironmentFile=%h/.config/tank-monitor/env
+ExecStart=/usr/bin/python3 -u -m server.web
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=default.target

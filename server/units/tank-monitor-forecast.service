@@ -1,0 +1,9 @@
+[Unit]
+Description=Tank monitor: hourly forecast per station
+After=tank-monitor-collect.service
+
+[Service]
+Type=oneshot
+WorkingDirectory=%h/esp_nuc_tank_monitor
+ExecStart=/usr/bin/python3 -u -m server.forecast
+TimeoutStartSec=2min

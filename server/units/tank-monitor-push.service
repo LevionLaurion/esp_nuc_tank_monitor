@@ -1,0 +1,14 @@
+[Unit]
+Description=Tank monitor: push to the ESP display
+After=network-online.target
+
+[Service]
+WorkingDirectory=%h/esp_nuc_tank_monitor
+# Holds TANK_MONITOR_ESP_URL and TANK_MONITOR_PUSH_KEY. Mode 600.
+EnvironmentFile=%h/.config/tank-monitor/env
+ExecStart=/usr/bin/python3 -u -m server.push
+Restart=always
+RestartSec=15
+
+[Install]
+WantedBy=default.target

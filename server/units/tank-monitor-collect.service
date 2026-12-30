@@ -1,0 +1,11 @@
+[Unit]
+Description=Tank monitor: collect run (Tankerkoenig request)
+After=network-online.target
+
+[Service]
+Type=oneshot
+WorkingDirectory=%h/esp_nuc_tank_monitor
+# Holds TANKERKOENIG_APIKEY. Outside the repo, mode 600.
+EnvironmentFile=%h/.config/tank-monitor/env
+ExecStart=/usr/bin/python3 -u -m server.collect
+TimeoutStartSec=2min
