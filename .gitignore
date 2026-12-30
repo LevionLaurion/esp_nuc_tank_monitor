@@ -1,0 +1,6 @@
+.pio/
+config.h
+__pycache__/
+server/data/
+server/env
+.env
